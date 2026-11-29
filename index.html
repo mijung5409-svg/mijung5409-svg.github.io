@@ -1,10 +1,19 @@
-\<!doctype html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title> 포트폴리오 </title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    #content-projects { background: #fef8e8; scroll-margin-top: 105px; }
+    .content-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .content-grid article { min-width: 0; padding: clamp(16px, 3vw, 28px); background: white; border: 1px solid #ebe2cd; border-radius: 12px; }
+    .content-grid h3 { margin-bottom: 8px; }
+    .content-grid video, .content-grid img { display: block; max-width: 100%; margin: 16px auto 0; border-radius: 6px; }
+    .content-grid video { width: min(100%, 250px); aspect-ratio: 9 / 16; background: #171717; }
+    @media (max-width: 700px) { .content-grid { grid-template-columns: minmax(0, 1fr); } #content-projects { padding-block: 64px; scroll-margin-top: 125px; } }
+  </style>
 </head>
 
 <body>
@@ -24,6 +33,7 @@
             <li><a href="#about"> About </a></li>
             <li><a href="#project1"> Portfolio I</a></li>
             <li><a href="#project2"> Portfolio II</a></li>
+            <li><a href="#content-projects"> Content </a></li>
             <li><a href="#contact"> Contact </a></li>
           </ul>
         </nav>
@@ -132,6 +142,33 @@
     </div>
   </section>
 
+
+  <section id="content-projects" aria-labelledby="content-title">
+    <h2 class="title" id="content-title">Content Projects</h2>
+    <div class="content-grid">
+      <article>
+        <h3>런온 2탄 굿즈 영상</h3>
+        <p>실물 굿즈와 엽서 캐릭터를 가까이 보여주는 20.4초 세로 영상입니다.</p>
+        <video controls playsinline preload="metadata" poster="runon-cover.jpg" src="runon-goods.mp4" aria-label="런온 굿즈 영상">영상 재생을 지원하는 브라우저에서 볼 수 있습니다.</video>
+      </article>
+      <article>
+        <h3>런온 굿즈 카드뉴스</h3>
+        <p>엽서 캐릭터와 실물 굿즈를 중심으로 구성한 SNS 카드뉴스 6장입니다.</p>
+        <a class="btn" href="https://www.figma.com/design/9GGYqC4PYiy6AykLl9C3QR?node-id=47-2">Figma에서 6장 보기</a>
+      </article>
+      <article>
+        <h3>마이스튜디오 쇼룸 숏츠</h3>
+        <p>쇼룸 공간과 작업 모습을 담은 38.3초 세로 영상입니다. 사진 컷에 투명 로고를 적용했습니다.</p>
+        <video controls playsinline preload="metadata" poster="mystudio-cover.jpg" src="mystudio-showroom.mp4" aria-label="마이스튜디오 쇼룸 숏츠">영상 재생을 지원하는 브라우저에서 볼 수 있습니다.</video>
+      </article>
+      <article>
+        <h3>마이스튜디오 쇼룸 카드뉴스</h3>
+        <p>공간 전경부터 제작 과정과 전시 디테일까지 소개하는 카드뉴스 7장입니다.</p>
+        <img src="mystudio-card-news.png" alt="마이스튜디오 쇼룸 카드뉴스 7장 모아보기" loading="lazy">
+        <a class="btn" href="mystudio-card-news.pdf">카드뉴스 PDF 보기</a>
+      </article>
+    </div>
+  </section>
 
   <!-- 연락처 -->
   <footer id="contact">
