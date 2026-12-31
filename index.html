@@ -6,13 +6,18 @@
   <title> 포트폴리오 </title>
   <link rel="stylesheet" href="style.css">
   <style>
-    #content-projects { background: #fef8e8; scroll-margin-top: 105px; }
-    .content-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-    .content-grid article { min-width: 0; padding: clamp(16px, 3vw, 28px); background: white; border: 1px solid #ebe2cd; border-radius: 12px; }
-    .content-grid h3 { margin-bottom: 8px; }
-    .content-grid video, .content-grid img { display: block; max-width: 100%; margin: 16px auto 0; border-radius: 6px; }
-    .content-grid video { width: min(100%, 250px); aspect-ratio: 9 / 16; background: #171717; }
-    @media (max-width: 700px) { .content-grid { grid-template-columns: minmax(0, 1fr); } #content-projects { padding-block: 64px; scroll-margin-top: 125px; } }
+    #content-projects { background: #fef8e8; scroll-margin-top: 125px; }
+    .content-grid { max-width: 1120px; margin: auto; display: grid; gap: 24px; }
+    .content-project { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); align-items: center; gap: clamp(20px, 5vw, 64px); padding: clamp(18px, 4vw, 42px); background: white; border: 1px solid #ebe2cd; border-radius: 12px; }
+    .content-project video { display: block; width: min(100%, 250px); aspect-ratio: 9 / 16; object-fit: contain; margin: auto; border-radius: 8px; background: #171717; }
+    .content-copy h3 { font-size: clamp(21px, 3vw, 29px); margin-bottom: 10px; }
+    .content-copy p { margin-bottom: 8px; }
+    .content-copy .btn { width: auto; margin-right: 6px; }
+    @media (max-width: 700px) {
+      #content-projects { padding-block: 64px; }
+      .content-project { grid-template-columns: minmax(0, 1fr); }
+      .content-copy { grid-row: 1; }
+    }
   </style>
 </head>
 
@@ -146,26 +151,44 @@
   <section id="content-projects" aria-labelledby="content-title">
     <h2 class="title" id="content-title">Content Projects</h2>
     <div class="content-grid">
-      <article>
-        <h3>런온 2탄 굿즈 영상</h3>
-        <p>실물 굿즈와 엽서 캐릭터를 가까이 보여주는 20.4초 세로 영상입니다.</p>
-        <video controls playsinline preload="metadata" poster="runon-cover.jpg" src="runon-goods.mp4" aria-label="런온 굿즈 영상">영상 재생을 지원하는 브라우저에서 볼 수 있습니다.</video>
+      <article class="content-project">
+        <video controls playsinline preload="none" poster="content-mystudio-poster.jpg" aria-label="마이스튜디오 쇼룸 영상">
+          <source src="content-mystudio.mp4" type="video/mp4">
+        </video>
+        <div class="content-copy">
+          <h3>마이스튜디오 쇼룸</h3>
+          <p>쇼룸 전경에서 작업 과정과 전시 디테일까지 공간을 둘러보는 흐름으로 구성했습니다. 영상의 사진 컷에는 투명 로고를 적용했습니다.</p>
+          <p><strong>담당</strong> 쇼룸 소개 카드뉴스 구성 · 세로형 영상 편집</p>
+          <p><strong>영상 길이</strong> 38.3초</p>
+          <a class="btn" href="content-mystudio.pdf">카드뉴스 PDF 보기</a>
+          <a class="btn" href="content-mystudio.mp4">영상 파일 열기</a>
+        </div>
       </article>
-      <article>
-        <h3>런온 굿즈 카드뉴스</h3>
-        <p>엽서 캐릭터와 실물 굿즈를 중심으로 구성한 SNS 카드뉴스 6장입니다.</p>
-        <a class="btn" href="https://www.figma.com/design/9GGYqC4PYiy6AykLl9C3QR?node-id=47-2">Figma에서 6장 보기</a>
+      <article class="content-project">
+        <video controls playsinline preload="none" poster="content-runon-1-poster.jpg" aria-label="따뜻한 배움 런온 1탄 영상">
+          <source src="content-runon-1.mp4" type="video/mp4">
+        </video>
+        <div class="content-copy">
+          <h3>따뜻한 배움 런온 1탄</h3>
+          <p>청소년과 대학생 멘토가 생각을 나누고 함께 문장을 만드는 과정을 담았습니다.</p>
+          <p><strong>담당</strong> 카드뉴스 구성 · 현장 영상 편집</p>
+          <p><strong>영상 길이</strong> 35초</p>
+          <a class="btn" href="content-runon-1.pdf">카드뉴스 PDF 보기</a>
+          <a class="btn" href="content-runon-1.mp4">영상 파일 열기</a>
+        </div>
       </article>
-      <article>
-        <h3>마이스튜디오 쇼룸 숏츠</h3>
-        <p>쇼룸 공간과 작업 모습을 담은 38.3초 세로 영상입니다. 사진 컷에 투명 로고를 적용했습니다.</p>
-        <video controls playsinline preload="metadata" poster="mystudio-cover.jpg" src="mystudio-showroom.mp4" aria-label="마이스튜디오 쇼룸 숏츠">영상 재생을 지원하는 브라우저에서 볼 수 있습니다.</video>
-      </article>
-      <article>
-        <h3>마이스튜디오 쇼룸 카드뉴스</h3>
-        <p>공간 전경부터 제작 과정과 전시 디테일까지 소개하는 카드뉴스 7장입니다.</p>
-        <img src="mystudio-card-news.png" alt="마이스튜디오 쇼룸 카드뉴스 7장 모아보기" loading="lazy">
-        <a class="btn" href="mystudio-card-news.pdf">카드뉴스 PDF 보기</a>
+      <article class="content-project">
+        <video controls playsinline preload="none" poster="content-runon-2-poster.jpg" aria-label="따뜻한 배움 런온 2탄 영상">
+          <source src="content-runon-2.mp4" type="video/mp4">
+        </video>
+        <div class="content-copy">
+          <h3>따뜻한 배움 런온 2탄</h3>
+          <p>응원 문장이 키링, 엽서, 볼펜으로 완성되는 과정을 소개하고, 실제 굿즈의 인쇄와 형태를 가까이 보여줍니다.</p>
+          <p><strong>담당</strong> 카드뉴스 구성 · 굿즈 영상과 자막 편집</p>
+          <p><strong>영상 길이</strong> 20.4초</p>
+          <a class="btn" href="content-runon-2.pdf">카드뉴스 PDF 보기</a>
+          <a class="btn" href="content-runon-2.mp4">영상 파일 열기</a>
+        </div>
       </article>
     </div>
   </section>
